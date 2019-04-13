@@ -64,6 +64,25 @@ Routes:
         + userId(int) - идентификатор пользователя счёта
         + amount(int) - сумма на счёте
 
+# правонарушения
+frontend: React.js  
+backend: Vapor(Swift)
+database: Fluent ORM(MySQL)
+Routes:  
+  * /fixation
+    + GET - проверка правонарушений
+    + POST - фиксация правонарушений
+      + params:
+        + fromId(int) - идентификатор пользователя
+        + model(string) - название модели  
+        + ownerId(int?) - идентификатор владельца авто 
+        + isInCarjacking(bool) - находится ли авто в угоне 
+        + fix(string) - пометка фиксации
+  * /seizure
+     + POST - изъятие водительских прав
+        + fromId (int) - идентификатор пользователя
+        + driver's license (string) - пометка об изъятии
+
 # Technologies
 * React.js - frontend
 * Node.js - backend
